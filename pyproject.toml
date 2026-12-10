@@ -1,0 +1,18 @@
+[project]
+name = "read-ctrlr"
+version = "0.1.0"
+description = "RadioLink T8FB serial-to-vJoy bridge with an eight-channel terminal monitor"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyserial>=3.5",
+    "pyvjoy>=1.0.1",
+    "tqdm>=4.70.0",
+]
+
+[project.scripts]
+read-ctrlr = "read_ctrlr.t8fb_vjoy:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
